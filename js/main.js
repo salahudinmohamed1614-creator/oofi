@@ -9,7 +9,7 @@
 /* ---- SITE CONFIG: beddel xogtan marka xogta dhabta ah la helo ---- */
 const OOFI = {
   whatsapp: "252770981614",          // lambarka WhatsApp (format: 252XXXXXXXXX, aan lahayn + ama meelo bannaan)
-  phone: "+252 77 098 1614",
+  phone: "0770981614",
   email: "info@oofi-legal.so",        // TODO: email-ka rasmiga ah
   address: { so: "Muqdisho, Soomaaliya", en: "Mogadishu, Somalia" }, // TODO: cinwaanka saxda ah
   hours: { so: "Sabti – Khamiis, 8:00 – 17:00", en: "Sat – Thu, 8:00 AM – 5:00 PM" },
