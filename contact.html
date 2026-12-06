@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="so" data-lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nala Soo Xiriir | Oofi Legal Firm</title>
+  <meta name="description" content="Ballan ku qabso Oofi Legal Firm: WhatsApp, taleefan, email ama xafiiska Muqdisho.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="index.html"><span class="so">Hoyga</span><span class="en">Home</span></a> / <span class="so">Nala Soo Xiriir</span><span class="en">Contact</span></div>
+      <h1><span class="so">Aan ka wada hadalno baahidaada sharci</span><span class="en">Let's talk about your legal needs</span></h1>
+      <p><span class="so">Buuxi foomka, waxaad helaysaa lambar tixraac ah, kooxdeennuna si degdeg ah ayay kuu soo jawaabi doontaa. Haddii aad doorbideyso, WhatsApp nagu soo qor.</span><span class="en">Fill in the form and you'll get a reference number; our team will respond quickly. Prefer WhatsApp? Message us directly.</span></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split" style="align-items:start;grid-template-columns:1.25fr .75fr">
+        <div class="form-card reveal">
+          <h2 style="font-size:2rem"><span class="so">Ballan qabso</span><span class="en">Book a consultation</span></h2>
+          <p class="muted"><span class="so">Meelaha calaamadda * leh waa qasab.</span><span class="en">Fields marked * are required.</span></p>
+          <form id="intakeForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name"><span class="so">Magaca oo buuxa *</span><span class="en">Full name *</span></label>
+                <input id="name" name="name" type="text" required autocomplete="name" data-ph-so="Magacaaga" data-ph-en="Your name">
+              </div>
+              <div class="field">
+                <label for="phone"><span class="so">Taleefan / WhatsApp *</span><span class="en">Phone / WhatsApp *</span></label>
+                <input id="phone" name="phone" type="tel" required autocomplete="tel" data-ph-so="+252 6X XXX XXXX" data-ph-en="+252 6X XXX XXXX">
+              </div>
+              <div class="field">
+                <label for="city"><span class="so">Magaalada / Waddanka</span><span class="en">City / Country</span></label>
+                <input id="city" name="city" type="text" data-ph-so="Tusaale: Muqdisho" data-ph-en="e.g. Mogadishu">
+              </div>
+              <div class="field">
+                <label for="service"><span class="so">Adeegga *</span><span class="en">Service *</span></label>
+                <select id="service" name="service" required>
+                  <option value="adr" data-so="ADR & Xaqiijinta Maxkamadda" data-en="ADR & Court Certification">ADR & Xaqiijinta Maxkamadda</option>
+                  <option value="land" data-so="Lahaanshaha Dhulka 14-Maalmood" data-en="14-Day Land Title">Lahaanshaha Dhulka 14-Maalmood</option>
+                  <option value="docs" data-so="Dukumentiyo & Notarization" data-en="Documents & Notarization">Dukumentiyo & Notarization</option>
+                  <option value="sme" data-so="Xirmada SME" data-en="SME Subscription">Xirmada SME</option>
+                  <option value="corporate" data-so="Shirkad / NGO Advisory" data-en="Corporate / NGO Advisory">Shirkad / NGO Advisory</option>
+                  <option value="diaspora" data-so="Adeegga Qurbajoogta" data-en="Diaspora Services">Adeegga Qurbajoogta</option>
+                  <option value="women" data-so="Rugta Haweenka (bilaash)" data-en="Women's Clinic (free)">Rugta Haweenka (bilaash)</option>
+                  <option value="training" data-so="Tababar" data-en="Training">Tababar</option>
+                  <option value="policy" data-so="Siyaasad / Iskaashi" data-en="Policy / Partnership">Siyaasad / Iskaashi</option>
+                  <option value="other" data-so="Wax kale" data-en="Other">Wax kale</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label><span class="so">Luqadda aad doorbideyso</span><span class="en">Preferred language</span></label>
+                <div class="radio-row">
+                  <label><input type="radio" name="language" value="Soomaali" checked> Soomaali</label>
+                  <label><input type="radio" name="language" value="English"> English</label>
+                  <label><input type="radio" name="language" value="العربية"> العربية</label>
+                </div>
+              </div>
+              <div class="field full">
+                <label><span class="so">Habka la-tashiga</span><span class="en">Consultation mode</span></label>
+                <div class="radio-row">
+                  <label><input type="radio" name="mode" value="in_person" checked> <span class="so">Xafiiska</span><span class="en">In person</span></label>
+                  <label><input type="radio" name="mode" value="video"> WhatsApp / Video</label>
+                  <label><input type="radio" name="mode" value="phone"> <span class="so">Taleefan</span><span class="en">Phone</span></label>
+                </div>
+              </div>
+              <div class="field full">
+                <label for="message"><span class="so">Si kooban noogu sharax xaaladdaada</span><span class="en">Briefly describe your situation</span></label>
+                <textarea id="message" name="message" data-ph-so="Ha ku qorin xog aad u xasaasi ah halkan. Waxaan kaala hadli doonnaa si qarsoodi ah." data-ph-en="Please don't include highly sensitive details here; we'll discuss them confidentially."></textarea>
+              </div>
+            </div>
+            <!-- Honeypot (spam trap): hidden from real visitors -->
+            <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="btn-row" style="margin-top:26px">
+              <button type="submit" class="btn btn-navy" id="submitBtn"><span class="so">Dir codsiga</span><span class="en">Submit request</span> <i data-icon="arrow"></i></button>
+              <button type="button" class="btn btn-wa" id="waBtn"><i data-wa-icon></i> <span class="so">Ama u dir WhatsApp</span><span class="en">Or send via WhatsApp</span></button>
+            </div>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+            <p class="form-note"><span class="so">Codsigaaga waxaa si ammaan ah loogu kaydinayaa nidaamkeenna, kooxdeennuna way kuu soo jawaabi doontaa. Haddii aad doorbideyso, WhatsApp ku dir.</span><span class="en">Your request is stored securely and our team will get back to you. Prefer WhatsApp? Use the green button.</span></p>
+          </form>
+        </div>
+
+        <aside class="reveal">
+          <div class="card" style="background:var(--navy-800);border:0;padding:40px">
+            <h3 style="color:#fff"><span class="so">Xiriirka tooska ah</span><span class="en">Direct contact</span></h3>
+            <div class="contact-item"><div class="ico"><i data-icon="phone"></i></div><div><strong><span class="so">Taleefan</span><span class="en">Phone</span></strong><span id="c-phone"></span></div></div>
+            <div class="contact-item"><div class="ico"><i data-icon="mail"></i></div><div><strong>Email</strong><span id="c-email"></span></div></div>
+            <div class="contact-item"><div class="ico"><i data-icon="pin"></i></div><div><strong><span class="so">Xafiiska</span><span class="en">Office</span></strong><span><span class="so">Muqdisho, Soomaaliya</span><span class="en">Mogadishu, Somalia</span></span></div></div>
+            <div class="contact-item"><div class="ico"><i data-icon="clock"></i></div><div><strong><span class="so">Saacadaha</span><span class="en">Hours</span></strong><span><span class="so">Sabti – Khamiis, 8:00 – 17:00</span><span class="en">Sat – Thu, 8:00 AM – 5:00 PM</span></span></div></div>
+            <a class="btn btn-wa" style="width:100%;margin-top:20px" data-wa="Asc, waxaan u baahanahay caawimaad sharci."><i data-wa-icon></i> <span class="so">Hadda WhatsApp ku qor</span><span class="en">Message us now</span></a>
+          </div>
+          <div class="card" style="margin-top:20px;border-color:var(--rose-600)">
+            <div class="ico rose"><i data-icon="lock"></i></div>
+            <h4><span class="so">Kiisaska GBV & qarsoodiga</span><span class="en">GBV & confidential cases</span></h4>
+            <p style="margin:0"><span class="so">Haddii aad tahay haweeney u baahan ilaalin, si qarsoodi ah ayaan kuula hadli doonnaa. Qareen haweeney ah ayaa kula shaqeyn doonta. Adeeggani waa bilaash.</span><span class="en">If you are a woman needing protection, we will speak with you confidentially, with a woman lawyer. This service is free.</span></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script>window.OOFI_DEMO = true;</script><script src="js/main.js"></script>
+<script>
+  document.getElementById("c-phone").textContent = OOFI.phone;
+  document.getElementById("c-email").textContent = OOFI.email;
+</script>
+</body>
+</html>

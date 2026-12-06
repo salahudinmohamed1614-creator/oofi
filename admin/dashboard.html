@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard (Demo) | Oofi Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <style>
+    .demo-bar { background: var(--gold-100); border: 1px solid var(--gold); color: #5E4A1C; padding: 12px 16px; border-radius: 10px; margin-bottom: 22px; font-weight: 500; }
+    .view { display: none; }
+    .view.on { display: block; }
+  </style>
+</head>
+<body class="has-side">
+<aside class="a-side">
+  <a href="dashboard.html" class="a-logo"><span>O</span> Oofi <small>Demo</small></a>
+  <nav class="a-nav" id="nav">
+    <a href="#dashboard" data-v="dashboard">▦ <span>Dashboard</span></a>
+    <a href="#bookings" data-v="bookings">📅 <span>Ballamaha</span></a>
+    <a href="#content" data-v="content">✏️ <span>Qoraalka Bogagga</span></a>
+    <a href="#prices" data-v="prices">💲 <span>Qiimaha</span></a>
+    <a href="#settings" data-v="settings">⚙️ <span>Settings</span></a>
+  </nav>
+  <div class="a-side-foot">
+    <a href="../index.html" class="a-site-link">Fur website-ka ↗</a>
+    <a href="index.html" class="a-site-link" style="color:#A9B7C6">Ka bax demo-ga</a>
+  </div>
+</aside>
+<div class="a-top-mobile">
+  <a href="dashboard.html" class="a-logo"><span>O</span> Oofi</a>
+  <button type="button" class="a-btn a-btn-light" onclick="document.body.classList.toggle('side-open')">Menu</button>
+</div>
+
+<main class="a-main">
+  <div class="demo-bar">🧪 Demo: xogtan waa tusaale. Kaydinta isbeddelada waxay ka shaqeysaa oo keliya nuqulka buuxa ee PHP + MySQL.</div>
+
+  <!-- Dashboard -->
+  <section class="view" id="v-dashboard">
+    <div class="page-head"><div><h1>Galab wanaagsan, admin</h1><p>Halkan waxaad ka maamuli kartaa ballamaha iyo dhammaan waxa website-ka ku qoran.</p></div></div>
+    <div class="stats four">
+      <div class="stat accent"><div class="n">3</div><div class="l">Ballamo cusub oo sugaya</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Maanta</div></div>
+      <div class="stat"><div class="n">9</div><div class="l">7-dii maalmood ee la soo dhaafay</div></div>
+      <div class="stat"><div class="n">24</div><div class="l">Dhammaan ballamaha</div></div>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <div class="panel-head"><h2>Ballamihii ugu dambeeyay</h2></div>
+        <table><tbody id="recent"></tbody></table>
+      </div>
+      <div class="panel">
+        <h2>Adeegyada la codsaday</h2>
+        <div class="bars" style="margin-top:14px">
+          <div class="bar-row"><span>ADR & Court Certification</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><b>8</b></div>
+          <div class="bar-row"><span>SME Subscription</span><div class="bar-track"><div class="bar-fill" style="width:62%"></div></div><b>5</b></div>
+          <div class="bar-row"><span>Documents & Notarization</span><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><b>4</b></div>
+          <div class="bar-row"><span>Diaspora Services</span><div class="bar-track"><div class="bar-fill" style="width:37%"></div></div><b>3</b></div>
+          <div class="bar-row"><span>Women's Clinic (free)</span><div class="bar-track"><div class="bar-fill" style="width:25%"></div></div><b>2</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bookings -->
+  <section class="view" id="v-bookings">
+    <div class="page-head"><div><h1>Ballamaha & Codsiyada</h1><p>Codsiyada ka yimid foomka website-ka.</p></div></div>
+    <div class="card"><table>
+      <thead><tr><th>Tixraac</th><th>Macmiilka</th><th class="hide-sm">Adeegga</th><th>Xaaladda</th><th class="hide-sm">Taariikh</th></tr></thead>
+      <tbody id="allBookings"></tbody>
+    </table></div>
+  </section>
+
+  <!-- Content -->
+  <section class="view" id="v-content">
+    <div class="page-head"><div><h1>Qoraalka Bogagga</h1><p>Dooro bog, beddel qoraalka aad rabto (Soomaali iyo English), kadibna riix <b>Kaydi</b>.</p></div></div>
+    <nav class="tabs"><a class="on">Hoyga (Home)</a><a>Nagu Saabsan</a><a>Adeegyada</a><a>ADR</a><a>Qiimaha</a><a>Aqoonta</a><a>Nala Soo Xiriir</a></nav>
+    <div class="group"><h2>Cadaalad degdeg ah, la awoodi karo, lana fulin karo.</h2>
+      <div class="field"><div class="field-head"><span class="kind">Cinwaanka weyn</span></div><div class="field-cols">
+        <div><div class="lang">SOOMAALI</div><textarea rows="1">Cadaalad degdeg ah, la awoodi karo, lana fulin karo.</textarea></div>
+        <div><div class="lang">ENGLISH</div><textarea rows="1">Justice that is fast, affordable and enforceable.</textarea></div></div></div>
+      <div class="field"><div class="field-head"><span class="kind">Badhan / Link</span></div><div class="field-cols">
+        <div><div class="lang">SOOMAALI</div><textarea rows="1">Ballan Qabso</textarea></div>
+        <div><div class="lang">ENGLISH</div><textarea rows="1">Book a Consultation</textarea></div></div></div>
+    </div>
+    <button class="a-btn a-btn-gold demo-save" style="margin-top:18px">Kaydi isbeddelada</button>
+  </section>
+
+  <!-- Prices -->
+  <section class="view" id="v-prices">
+    <div class="page-head"><div><h1>Qiimaha</h1><p>Qiime kasta wuxuu si toos ah isugu beddelayaa bog kasta oo uu ka muuqdo.</p></div></div>
+    <div class="card">
+      <div class="price-field"><div class="lbl"><strong>SME Startup (bishii)</strong><span>Hoyga, Qiimaha</span></div><input type="text" value="$100"><span></span></div>
+      <div class="price-field"><div class="lbl"><strong>SME Growth (bishii)</strong><span>Hoyga, Qiimaha</span></div><input type="text" value="$250"><span></span></div>
+      <div class="price-field"><div class="lbl"><strong>SME Premium (bishii)</strong><span>Hoyga, Qiimaha</span></div><input type="text" value="$500"><span></span></div>
+      <div class="price-field"><div class="lbl"><strong>Gorgortan Aasaasi ah (kiiskii)</strong><span>Qiimaha</span></div><input type="text" value="$300"><span></span></div>
+      <div class="price-field"><div class="lbl"><strong>Notarization Dijitaal ah</strong><span>Qiimaha</span></div><input type="text" value="$25"><span></span></div>
+    </div>
+    <button class="a-btn a-btn-gold demo-save" style="margin-top:18px">Kaydi qiimaha</button>
+  </section>
+
+  <!-- Settings -->
+  <section class="view" id="v-settings">
+    <div class="page-head"><div><h1>Settings</h1><p>Xogta guud ee website-ka iyo akoonnada admin-ka.</p></div></div>
+    <div class="grid2 even">
+      <div class="panel"><h2>📞 Xogta xiriirka</h2>
+        <label>Lambarka WhatsApp</label><input type="text" placeholder="252615551234">
+        <label>Email</label><input type="text" placeholder="info@oofi.so">
+        <label>Cinwaanka</label><input type="text" placeholder="Muqdisho, Soomaaliya">
+        <button class="a-btn a-btn-gold demo-save" style="margin-top:18px">Kaydi xiriirka</button></div>
+      <div class="panel"><h2>🖼️ Logo & 🌐 Baraha bulshada</h2>
+        <label>Facebook</label><input type="text" placeholder="https://facebook.com/...">
+        <label>LinkedIn</label><input type="text" placeholder="https://linkedin.com/company/...">
+        <label>Logo</label><input type="file" disabled>
+        <button class="a-btn a-btn-gold demo-save" style="margin-top:18px">Kaydi</button></div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const SAMPLE = [
+    ["OOF-261206-A1F3", "Macmiil Tusaale 1", "ADR & Court Certification", "new", "06 Dec, 10:12"],
+    ["OOF-261206-7C20", "Macmiil Tusaale 2", "SME Subscription", "new", "06 Dec, 09:40"],
+    ["OOF-261205-B98E", "Macmiil Tusaale 3", "Diaspora Services", "contacted", "05 Dec, 16:05"],
+    ["OOF-261205-4D11", "Macmiil Tusaale 4", "Documents & Notarization", "in_progress", "05 Dec, 11:30"],
+    ["OOF-261204-E6A2", "Macmiil Tusaale 5", "14-Day Land Title", "new", "04 Dec, 14:22"],
+    ["OOF-261203-0F7B", "Macmiil Tusaale 6", "Women's Clinic (free)", "closed", "03 Dec, 09:15"]
+  ];
+  const LABEL = { new: "Cusub", contacted: "La xiriiray", in_progress: "Socda", closed: "La xiray" };
+  const badge = s => `<span class="badge badge-${s}">${LABEL[s]}</span>`;
+  document.getElementById("recent").innerHTML = SAMPLE.map(r =>
+    `<tr><td><span class="ref">${r[0]}</span><div class="sub">${r[4]}</div></td><td><strong>${r[1]}</strong><div class="sub">${r[2]}</div></td><td style="text-align:right">${badge(r[3])}</td></tr>`).join("");
+  document.getElementById("allBookings").innerHTML = SAMPLE.map(r =>
+    `<tr><td><span class="ref">${r[0]}</span></td><td><strong>${r[1]}</strong></td><td class="hide-sm">${r[2]}</td><td>${badge(r[3])}</td><td class="hide-sm">${r[4]}</td></tr>`).join("");
+
+  function show() {
+    const v = (location.hash || "#dashboard").slice(1);
+    document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-" + v));
+    document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("on", a.dataset.v === v));
+    document.body.classList.remove("side-open");
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show); show();
+  document.querySelectorAll(".demo-save").forEach(b => b.addEventListener("click", () =>
+    alert("Demo: isbeddelada lama kaydin karo halkan. Nuqulka buuxa ee PHP (hosting) ayay ku shaqeeyaan.")));
+</script>
+</body>
+</html>
