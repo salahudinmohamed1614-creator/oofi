@@ -8,8 +8,8 @@
 
 /* ---- SITE CONFIG: beddel xogtan marka xogta dhabta ah la helo ---- */
 const OOFI = {
-  whatsapp: "252000000000",          // TODO: lambarka WhatsApp (format: 2526XXXXXXXX, aan lahayn + ama meelo bannaan)
-  phone: "+252 6X XXX XXXX",          // TODO
+  whatsapp: "252770981614",          // lambarka WhatsApp (format: 252XXXXXXXXX, aan lahayn + ama meelo bannaan)
+  phone: "+252 77 098 1614",
   email: "info@oofi-legal.so",        // TODO: email-ka rasmiga ah
   address: { so: "Muqdisho, Soomaaliya", en: "Mogadishu, Somalia" }, // TODO: cinwaanka saxda ah
   hours: { so: "Sabti – Khamiis, 8:00 – 17:00", en: "Sat – Thu, 8:00 AM – 5:00 PM" },
@@ -180,7 +180,7 @@ function renderFooter() {
       </div>
       <div class="footer-bottom">
         <span>© ${year} Oofi Legal Firm. ${t("Xuquuqda oo dhan way xifdisan tahay.", "All rights reserved.")}</span>
-        <span>${t("Macluumaadka boggan waa guud, ma aha talo sharci oo gaar ah.", "Information on this site is general and not legal advice.")} · <a href="admin/" rel="nofollow">Admin</a></span>
+        <span>${t("Macluumaadka boggan waa guud, ma aha talo sharci oo gaar ah.", "Information on this site is general and not legal advice.")}</span>
       </div>
     </div>
   </footer>
